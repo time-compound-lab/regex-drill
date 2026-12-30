@@ -10,7 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NEST = [16, 18, 20, 22, 24, 26]
 SPACE = [1000, 2000, 4000, 8000, 16000]
-COMMA = [50, 100, 200]
+COMMA = [50, 100, 200, 400]
 CASES = {  # 名前: (式, 頭, くり返す字, 終わり, n)
     "nest": (r"^(\d+)+$", "", "1", "x", NEST),
     "nest_fix": (r"^\d+$", "", "1", "x", NEST),
